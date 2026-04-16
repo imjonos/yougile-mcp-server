@@ -1,0 +1,1 @@
+"""YouGile MCP server package."""
